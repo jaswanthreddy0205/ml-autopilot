@@ -1,0 +1,511 @@
+age,gender,tenure_months,contract,monthly_charges,support_calls,churn
+22,Female,58,Monthly,20.0,4,No
+58,Male,53,Monthly,42.44,1,No
+52,Male,40,Monthly,33.79,0,No
+40,Male,63,Monthly,25.0,0,No
+40,Female,10,One year,46.09,1,Yes
+62,Female,66,Monthly,96.5,0,No
+22,Male,61,Monthly,,5,Yes
+54,Female,36,Two year,95.81,3,Yes
+28,Female,53,Monthly,78.22,1,No
+22,Female,37,Monthly,85.65,2,Yes
+45,Male,20,One year,51.98,2,Yes
+68,Male,57,Monthly,80.48,2,No
+56,Male,18,Monthly,84.57,2,Yes
+57,Male,23,Monthly,58.47,3,Yes
+55,Male,37,Two year,81.19,2,No
+58,Female,60,Monthly,81.32,2,Yes
+44,Male,28,Monthly,59.01,3,Yes
+24,Female,36,Monthly,47.54,2,No
+61,Female,3,Monthly,46.32,1,No
+41,Male,9,One year,71.73,3,Yes
+44,Female,4,Monthly,76.54,3,No
+37,Female,6,One year,54.15,4,Yes
+27,Female,62,One year,70.53,0,No
+66,Male,60,Two year,81.41,3,No
+58,Female,59,Monthly,82.36,3,No
+51,Female,4,Two year,101.04,1,No
+38,Male,6,One year,95.54,0,No
+60,Female,20,Monthly,49.97,3,Yes
+46,Male,41,One year,103.67,1,No
+41,Male,24,Two year,,2,Yes
+41,Male,35,Monthly,90.9,2,No
+29,Female,13,Two year,71.36,3,Yes
+22,Female,52,Monthly,61.76,4,Yes
+46,Female,23,One year,33.85,1,Yes
+64,Male,5,Two year,66.57,7,Yes
+21,Female,53,Monthly,38.81,2,No
+62,Female,65,Two year,89.35,5,No
+61,Female,2,Monthly,100.34,2,Yes
+32,Male,32,,54.06,2,Yes
+50,Female,59,One year,76.04,2,No
+26,Male,51,Monthly,55.49,0,No
+57,Female,61,,57.43,2,No
+54,Female,30,Monthly,400.0,2,Yes
+36,Female,27,Monthly,,0,No
+21,Male,51,Monthly,104.79,1,No
+68,Female,11,Monthly,60.36,2,No
+41,Female,17,Monthly,89.99,0,No
+64,Male,43,Monthly,71.95,1,No
+53,Male,48,One year,85.92,1,No
+58,Male,9,One year,61.06,2,Yes
+57,Male,37,One year,69.01,0,No
+28,Female,26,,67.69,2,Yes
+36,Male,36,Two year,53.28,2,No
+42,Female,69,One year,83.24,1,No
+43,Male,6,Monthly,83.0,4,Yes
+20,Male,71,Monthly,81.87,2,Yes
+46,Male,32,One year,100.74,1,Yes
+26,Male,55,Monthly,98.99,2,Yes
+56,Male,31,Monthly,62.5,3,Yes
+53,Male,23,Two year,77.46,2,Yes
+65,Male,55,Monthly,57.53,2,No
+56,Female,49,Monthly,70.47,0,No
+37,Female,11,Two year,58.01,1,No
+68,Female,51,One year,102.4,1,No
+39,Male,54,Monthly,77.27,4,Yes
+34,Female,28,Two year,65.64,2,Yes
+65,Female,66,Two year,93.87,5,No
+37,Female,46,Monthly,26.59,3,Yes
+21,Male,24,One year,29.72,1,Yes
+42,Male,1,Monthly,85.92,1,Yes
+59,Male,48,Monthly,71.21,4,Yes
+27,Female,15,One year,75.01,3,Yes
+42,Female,54,Monthly,43.47,1,No
+24,Female,38,One year,69.54,3,No
+53,Female,34,Two year,,2,No
+42,Female,12,Monthly,86.48,3,Yes
+35,Male,51,One year,73.39,2,No
+29,Male,12,Monthly,61.22,2,No
+47,Male,30,Two year,62.11,2,No
+52,Female,60,Monthly,27.42,3,Yes
+66,Female,66,One year,,3,No
+40,Male,71,One year,86.91,2,No
+26,Female,69,Monthly,38.49,1,Yes
+61,Female,40,One year,56.77,0,No
+50,Female,15,One year,46.85,1,No
+54,Male,60,One year,50.69,2,No
+23,Male,57,One year,71.07,1,No
+34,Female,71,Two year,28.31,3,No
+57,Male,47,Monthly,82.29,0,No
+61,Male,11,Monthly,85.08,1,Yes
+40,Male,36,Monthly,64.98,2,Yes
+59,Male,32,One year,20.39,2,No
+61,Female,60,Monthly,50.07,2,Yes
+38,Male,28,Monthly,94.66,0,Yes
+64,Female,24,Monthly,20.0,2,No
+32,Male,6,Two year,63.05,2,No
+30,Male,60,Monthly,46.4,4,No
+53,Male,54,One year,86.09,2,No
+51,Male,3,Monthly,56.5,2,No
+25,Male,31,Two year,78.08,2,No
+61,Male,35,Monthly,81.31,3,Yes
+28,Male,34,Monthly,106.72,0,Yes
+59,Male,66,Two year,65.94,2,Yes
+18,Female,11,Two year,77.52,0,No
+59,Male,22,Monthly,40.3,4,Yes
+58,Male,13,Monthly,93.81,3,Yes
+58,Female,18,One year,54.79,4,Yes
+52,Male,65,Two year,58.78,1,No
+42,Male,67,Monthly,69.56,1,No
+54,Male,4,Monthly,38.74,1,No
+32,Male,45,One year,74.58,2,No
+58,Female,17,One year,89.35,2,Yes
+46,Male,14,,75.86,3,Yes
+41,Female,21,One year,38.22,2,No
+44,Male,14,Monthly,67.52,1,Yes
+47,Male,35,Two year,,2,Yes
+19,Female,71,Two year,32.44,6,No
+25,Female,42,One year,48.5,1,No
+30,Female,52,Monthly,87.53,1,Yes
+23,Female,36,Monthly,75.4,1,Yes
+40,Female,1,One year,78.24,2,No
+52,Female,6,Monthly,107.19,0,Yes
+52,Female,20,Two year,79.37,1,No
+42,Female,18,Monthly,,0,Yes
+62,Male,60,One year,124.21,1,No
+47,Female,60,Two year,65.72,2,No
+22,Female,61,Monthly,,1,Yes
+57,Female,46,Monthly,78.56,0,No
+47,Male,40,One year,78.78,4,Yes
+51,Female,47,One year,59.47,2,No
+47,Male,29,Monthly,49.35,6,Yes
+46,Female,48,One year,116.2,1,No
+22,Female,57,Two year,76.54,2,No
+47,Female,55,Monthly,55.35,1,No
+59,Female,44,Monthly,,4,Yes
+33,Male,5,Monthly,67.82,1,Yes
+49,Female,52,Monthly,,0,No
+19,Female,27,Monthly,81.25,1,No
+36,Male,53,,44.16,3,No
+40,Male,39,One year,77.05,2,No
+69,Male,63,Monthly,108.26,2,Yes
+29,Male,25,Two year,79.32,1,No
+32,Male,67,Monthly,62.48,2,No
+39,Female,60,Monthly,59.86,5,Yes
+69,Male,24,One year,61.79,1,No
+62,Female,35,Two year,64.92,2,No
+19,Female,38,Monthly,62.44,2,Yes
+30,Male,55,Monthly,88.33,2,Yes
+60,Male,49,Monthly,35.34,2,No
+21,Male,61,Monthly,87.24,1,No
+62,Female,27,Monthly,62.41,1,Yes
+32,Male,36,Monthly,77.54,3,No
+65,Female,31,Monthly,47.46,3,Yes
+33,Male,65,Monthly,96.57,0,No
+40,Male,22,Two year,94.91,5,No
+52,Male,42,One year,,0,No
+24,Male,9,Monthly,39.7,3,Yes
+46,Male,61,Monthly,86.58,2,Yes
+44,Female,28,Monthly,78.1,3,Yes
+58,Female,25,Monthly,37.89,0,Yes
+69,Female,42,One year,69.51,3,No
+52,Male,36,Two year,,3,Yes
+39,Female,61,Two year,81.12,1,No
+39,Female,38,Two year,73.55,2,Yes
+39,Male,37,Two year,75.82,1,No
+60,Male,8,Two year,,1,Yes
+34,Male,2,Monthly,94.52,2,Yes
+26,Male,29,Monthly,20.0,3,No
+35,Male,71,Monthly,63.65,5,Yes
+19,Female,66,One year,66.71,4,No
+23,Male,45,,34.96,1,No
+22,Male,45,Two year,71.88,5,Yes
+58,Male,28,One year,94.98,3,No
+55,Female,13,Monthly,48.27,1,Yes
+54,Male,1,Monthly,76.73,3,Yes
+42,Male,25,Monthly,51.68,2,Yes
+55,Male,23,Monthly,56.56,0,Yes
+26,Female,14,,99.55,3,No
+64,Male,19,One year,59.15,3,No
+44,Male,2,One year,79.24,1,No
+66,Male,44,Monthly,32.58,1,No
+25,Female,66,Monthly,107.25,0,No
+43,Male,50,Monthly,82.05,4,No
+54,Male,32,One year,66.35,2,Yes
+43,Female,30,One year,81.51,4,Yes
+41,Male,22,Monthly,41.8,1,No
+26,Female,11,Two year,93.65,1,Yes
+37,Male,43,Monthly,63.52,1,Yes
+30,Female,41,Two year,65.92,2,Yes
+33,Male,1,Monthly,60.17,0,Yes
+53,Male,30,Monthly,58.39,1,Yes
+50,Male,20,Two year,83.89,2,Yes
+49,Male,13,Monthly,75.12,1,Yes
+36,Male,50,Monthly,83.03,2,Yes
+67,Female,38,Monthly,69.82,1,No
+22,Female,45,Monthly,80.26,3,Yes
+35,Male,51,One year,61.62,1,No
+24,Male,70,Two year,114.59,1,No
+35,Female,57,Two year,38.64,3,No
+68,Female,45,Monthly,,2,No
+37,Male,63,Monthly,97.36,0,No
+65,Male,34,Monthly,52.96,0,No
+43,Female,70,Monthly,114.59,2,Yes
+54,Female,55,Monthly,89.91,3,Yes
+41,Female,47,Two year,89.42,2,No
+31,Male,65,Two year,70.56,0,No
+57,Female,37,One year,65.66,4,No
+68,Male,52,,65.81,2,No
+31,Female,21,Monthly,77.81,2,Yes
+58,Female,69,Monthly,98.02,1,No
+31,Male,45,Monthly,73.63,1,No
+55,Male,56,Monthly,51.77,1,No
+59,Male,33,Monthly,,3,Yes
+41,Male,62,Monthly,88.42,0,No
+56,Male,6,Two year,83.09,0,No
+32,Male,9,Monthly,84.91,2,Yes
+22,Male,37,Two year,64.58,1,No
+23,Female,53,Monthly,51.42,3,Yes
+41,Female,58,One year,52.64,3,No
+64,Male,32,Monthly,37.29,0,No
+24,Female,47,Monthly,74.74,6,Yes
+41,Male,40,Monthly,68.33,2,Yes
+54,Male,69,Monthly,61.2,5,No
+28,Female,47,Two year,20.0,0,No
+55,Male,30,Monthly,45.05,1,No
+33,Female,69,One year,400.0,0,No
+60,Male,8,Monthly,56.71,1,No
+48,Female,70,Monthly,77.21,2,No
+46,Female,11,Monthly,42.19,2,No
+27,Male,21,Monthly,98.77,5,Yes
+42,Male,59,Two year,67.12,3,No
+62,Female,53,Two year,,4,No
+19,Male,69,One year,116.52,1,No
+57,Male,54,Monthly,100.33,2,No
+43,Female,46,Monthly,,3,No
+55,Male,25,Two year,58.14,4,No
+52,Male,1,,63.49,1,Yes
+40,Female,9,Monthly,80.2,2,Yes
+34,Male,22,Monthly,67.9,1,Yes
+50,Male,3,One year,62.1,1,No
+25,Male,37,One year,99.34,4,Yes
+48,Male,56,,67.72,4,Yes
+22,Male,69,,115.99,0,No
+51,Female,35,Monthly,71.81,1,No
+50,Male,63,Two year,105.71,3,Yes
+22,Female,70,Monthly,77.15,0,No
+57,Male,62,One year,89.26,2,No
+39,Female,34,Monthly,55.51,2,No
+58,Female,24,Two year,52.92,3,No
+20,Female,70,Monthly,79.19,4,No
+27,Male,18,Monthly,89.77,2,Yes
+43,Female,30,Monthly,70.81,4,Yes
+27,Female,6,Monthly,44.27,5,Yes
+35,Male,57,Monthly,42.79,0,No
+52,Male,47,One year,400.0,0,No
+25,Female,7,Monthly,34.65,2,Yes
+53,Male,16,Two year,72.19,1,No
+23,Female,40,Monthly,92.5,1,No
+27,Female,39,One year,69.73,2,No
+48,Male,57,Monthly,24.79,2,No
+59,Female,19,One year,66.18,5,No
+26,Male,66,One year,66.74,0,No
+33,Male,32,,111.92,4,No
+66,Male,59,Two year,40.86,2,No
+69,Female,17,Monthly,62.19,1,No
+48,Male,3,Monthly,104.12,3,Yes
+41,Male,4,One year,79.0,1,No
+36,Female,27,Two year,81.27,4,Yes
+49,Female,68,Monthly,72.29,1,No
+48,Female,4,Monthly,76.6,1,No
+33,Male,27,Two year,85.55,0,No
+19,Male,8,One year,53.81,4,No
+25,Female,67,Two year,87.56,1,No
+67,Male,48,Monthly,42.54,0,No
+39,Male,55,One year,76.57,2,No
+43,Male,51,Monthly,73.57,4,Yes
+42,Female,47,Two year,57.67,2,Yes
+58,Female,55,Monthly,69.55,1,Yes
+21,Female,1,One year,57.55,1,No
+22,Male,62,Monthly,48.57,1,No
+32,Male,53,One year,62.93,2,Yes
+43,Male,53,One year,47.92,3,Yes
+52,Female,28,Monthly,76.46,1,Yes
+43,Female,57,Two year,47.0,2,No
+40,Female,28,Monthly,84.24,4,Yes
+66,Male,4,One year,46.37,2,No
+26,Female,65,Monthly,58.67,1,No
+47,Male,17,Monthly,57.51,2,Yes
+46,Male,8,Monthly,96.5,4,Yes
+42,Female,45,Monthly,76.61,1,Yes
+59,Female,17,Monthly,65.77,5,Yes
+31,Female,61,One year,79.97,3,No
+67,Male,32,One year,27.86,1,No
+35,Male,1,One year,69.14,1,Yes
+46,Female,68,Monthly,109.95,4,Yes
+45,Female,37,Monthly,72.65,1,No
+62,Male,19,Monthly,71.36,2,Yes
+40,Female,49,One year,80.96,3,No
+32,Female,38,Two year,87.91,6,Yes
+19,Female,3,,30.05,4,No
+36,Female,54,One year,36.35,1,No
+60,Female,29,Monthly,74.21,2,Yes
+18,Male,50,Monthly,55.7,1,No
+64,Male,64,Monthly,96.24,3,No
+46,Male,44,Monthly,63.7,3,Yes
+25,Male,48,One year,31.31,2,No
+33,Male,19,Two year,44.64,4,Yes
+46,Female,17,Monthly,20.0,2,No
+34,Female,30,Monthly,65.32,2,No
+23,Male,61,One year,66.23,2,No
+52,Female,38,Two year,61.51,6,No
+52,Male,25,One year,91.58,1,No
+24,Male,56,Monthly,93.97,3,No
+32,Female,61,One year,66.59,3,No
+30,Male,65,Monthly,27.31,2,No
+52,Male,22,Two year,82.35,3,No
+55,Female,51,Monthly,81.11,1,No
+55,Female,42,One year,76.19,1,No
+66,Male,32,Monthly,89.63,1,No
+57,Male,29,Monthly,46.7,3,Yes
+34,Female,9,Two year,110.18,1,No
+23,Male,20,One year,50.81,2,Yes
+49,Female,40,Monthly,84.98,2,Yes
+65,Male,63,Two year,36.25,2,No
+68,Male,62,,51.39,1,No
+29,Female,14,Monthly,100.33,1,Yes
+30,Male,49,Monthly,64.78,2,No
+19,Male,7,Monthly,86.8,2,Yes
+25,Male,48,One year,74.74,2,No
+46,Female,25,Monthly,67.9,1,Yes
+46,Female,32,Monthly,97.28,0,No
+37,Female,51,Two year,65.27,3,No
+34,Female,31,Two year,34.39,6,Yes
+61,Female,58,Two year,53.94,1,No
+41,Male,38,Two year,81.02,1,No
+60,Male,71,One year,77.91,5,No
+68,Male,46,One year,38.66,2,No
+34,Female,22,One year,55.51,3,No
+28,Female,56,Monthly,58.37,1,No
+67,Male,29,Monthly,62.69,0,Yes
+51,Female,38,,42.48,0,No
+33,Male,10,One year,57.43,2,Yes
+50,Male,9,Monthly,55.43,4,Yes
+44,Female,41,Monthly,85.43,1,Yes
+65,Female,14,One year,86.18,5,Yes
+31,Female,71,Monthly,67.08,4,No
+69,Female,61,Monthly,62.16,1,No
+66,Female,50,Two year,72.8,1,No
+27,Male,53,Two year,53.67,1,No
+26,Male,43,Monthly,47.06,1,No
+45,Male,5,Monthly,51.2,2,Yes
+20,Male,28,Monthly,57.3,0,Yes
+33,Male,36,One year,46.73,2,No
+40,Female,65,Two year,73.24,2,No
+68,Female,16,Monthly,84.59,1,No
+69,Male,36,One year,38.26,4,Yes
+25,Female,25,Monthly,70.5,2,Yes
+64,Female,10,Monthly,65.6,3,Yes
+22,Male,8,Two year,76.83,2,Yes
+56,Male,26,Monthly,69.74,1,Yes
+61,Male,6,Monthly,40.93,3,Yes
+64,Male,5,Monthly,44.75,1,Yes
+29,Female,25,One year,70.59,1,No
+64,Male,15,Two year,90.58,2,No
+24,Male,40,Two year,25.72,2,No
+44,Male,2,Monthly,76.91,5,Yes
+42,Male,22,Monthly,93.79,2,Yes
+34,Male,33,One year,66.94,0,No
+19,Female,69,Monthly,81.0,1,No
+58,Female,46,,400.0,3,No
+35,Female,63,One year,67.61,2,No
+52,Female,25,Monthly,37.58,1,Yes
+39,Female,32,Two year,23.11,1,No
+37,Female,30,Monthly,88.86,2,No
+64,Male,64,Monthly,50.3,1,No
+22,Male,69,One year,60.89,2,No
+56,Male,69,Monthly,42.27,1,No
+56,Male,54,One year,400.0,1,No
+37,Male,36,One year,66.52,0,No
+31,Male,39,Two year,55.41,2,No
+18,Female,70,Two year,77.56,2,No
+66,Male,21,Monthly,79.05,2,No
+67,Female,25,Monthly,76.42,3,Yes
+30,Female,64,One year,74.77,4,No
+19,Male,28,Two year,101.56,3,Yes
+24,Male,17,Monthly,48.65,3,Yes
+21,Female,40,Monthly,68.9,2,No
+61,Female,24,Monthly,92.65,2,Yes
+64,Female,64,Monthly,95.29,1,No
+25,Female,65,One year,41.56,0,No
+56,Female,22,Monthly,63.75,3,Yes
+27,Male,38,One year,97.16,2,Yes
+37,Male,70,Two year,80.16,4,No
+49,Male,53,Two year,73.91,0,No
+55,Male,16,,65.65,1,Yes
+63,Male,42,Monthly,62.32,3,No
+20,Male,45,One year,75.76,1,No
+28,Female,47,Two year,64.95,4,No
+32,Female,2,Monthly,69.15,1,Yes
+34,Male,22,Two year,71.57,3,No
+69,Female,61,Monthly,,0,No
+58,Female,18,Two year,80.64,4,Yes
+34,Female,22,Monthly,128.28,2,Yes
+68,Male,23,Monthly,34.46,1,Yes
+43,Female,13,Monthly,76.48,1,Yes
+44,Male,12,Monthly,54.8,2,Yes
+40,Female,25,Monthly,81.55,5,Yes
+25,Female,63,Monthly,70.93,3,No
+66,Female,1,Monthly,85.24,1,No
+18,Female,21,One year,93.51,1,Yes
+27,Male,5,Monthly,73.85,1,Yes
+29,Female,40,One year,92.64,3,No
+32,Female,18,Two year,23.11,3,No
+24,Male,57,,101.81,2,No
+18,Male,42,Monthly,77.5,2,Yes
+53,Female,56,Two year,91.56,1,No
+68,Male,46,Two year,45.6,2,No
+24,Male,32,Monthly,53.38,0,Yes
+33,Female,62,Two year,72.92,4,No
+44,Male,34,Monthly,69.66,3,Yes
+66,Male,68,Monthly,75.66,1,No
+54,Male,71,One year,91.69,3,No
+57,Female,42,Monthly,34.7,1,No
+48,Female,48,One year,89.48,3,No
+39,Female,19,Monthly,400.0,1,No
+28,Male,58,One year,65.92,1,No
+62,Male,48,Monthly,40.58,3,Yes
+59,Female,65,Monthly,80.06,1,No
+19,Female,19,Monthly,21.72,3,Yes
+55,Male,56,Monthly,82.97,5,Yes
+22,Male,34,One year,40.16,1,No
+56,Male,14,Monthly,71.07,4,Yes
+60,Female,13,Monthly,67.62,1,Yes
+24,Male,40,Monthly,93.39,2,Yes
+40,Female,23,Monthly,66.43,2,Yes
+24,Male,8,Two year,56.12,2,Yes
+47,Female,31,Monthly,59.87,2,Yes
+66,Female,47,Two year,95.46,6,No
+22,Female,23,Monthly,80.73,2,Yes
+38,Male,68,One year,62.29,0,No
+68,Male,56,Monthly,65.27,3,Yes
+33,Female,37,Monthly,38.66,1,No
+24,Male,67,Two year,77.77,7,Yes
+43,Female,31,Two year,34.8,0,No
+44,Female,10,Two year,85.04,1,No
+52,Female,3,Monthly,72.57,2,Yes
+34,Male,67,Monthly,117.74,4,Yes
+67,Female,69,One year,48.0,1,No
+45,Male,53,Monthly,67.95,2,Yes
+32,Female,8,One year,105.97,3,Yes
+67,Female,21,One year,93.83,1,No
+66,Female,3,One year,,1,Yes
+43,Male,4,Two year,74.48,1,No
+19,Female,18,One year,70.04,2,No
+49,Male,41,Monthly,75.64,1,Yes
+46,Male,5,Monthly,56.03,0,Yes
+25,Female,70,One year,68.21,4,No
+50,Male,33,Monthly,38.04,0,No
+61,Male,19,Monthly,72.7,3,Yes
+23,Female,37,Monthly,79.0,2,No
+55,Female,57,One year,65.45,2,No
+25,Female,23,Two year,37.7,5,No
+56,Male,4,,89.77,0,No
+39,Female,4,Monthly,77.29,2,Yes
+18,Male,61,Monthly,55.48,1,No
+68,Male,8,Monthly,64.39,0,No
+26,Male,46,Monthly,39.99,0,No
+48,Female,28,One year,49.49,4,No
+27,Male,56,One year,59.24,3,No
+66,Female,5,Monthly,94.57,1,Yes
+56,Female,64,Monthly,57.21,6,Yes
+59,Female,50,,82.8,2,No
+40,Female,32,Two year,59.23,2,No
+42,Female,15,One year,74.96,1,No
+50,Female,70,Monthly,67.17,0,No
+58,Female,22,Two year,87.46,0,No
+62,Female,35,Monthly,59.3,2,No
+18,Male,28,Monthly,38.55,1,Yes
+52,Female,17,Two year,42.36,0,No
+23,Male,30,Monthly,59.36,3,No
+32,Male,11,Monthly,45.02,1,No
+61,Male,1,One year,78.2,2,No
+31,Male,21,Monthly,60.68,5,Yes
+59,Male,8,One year,117.49,0,No
+42,Male,30,Monthly,35.25,0,Yes
+30,Male,62,Monthly,,0,No
+35,Male,12,Monthly,47.44,3,Yes
+45,Female,1,Monthly,60.13,1,No
+57,Female,8,Monthly,72.83,1,No
+49,Male,37,Monthly,23.49,1,No
+66,Female,20,Two year,74.74,3,Yes
+63,Male,35,Monthly,108.06,1,Yes
+57,Female,3,Monthly,60.93,1,No
+49,Female,24,Monthly,75.2,3,Yes
+33,Male,30,Monthly,90.5,1,Yes
+39,Male,31,Monthly,66.72,1,No
+24,Male,40,One year,58.38,2,No
+37,Female,56,Monthly,24.49,4,No
+66,Male,34,Two year,82.82,0,No
+40,Male,60,Two year,67.74,4,Yes
+46,Male,44,Monthly,63.7,3,Yes
+51,Female,38,,42.48,0,No
+64,Male,43,Monthly,71.95,1,No
+37,Female,46,Monthly,26.59,3,Yes
+23,Male,30,Monthly,59.36,3,No
+30,Male,62,Monthly,,0,No
+52,Female,38,Two year,61.51,6,No
+29,Female,13,Two year,71.36,3,Yes
+20,Female,70,Monthly,79.19,4,No
+40,Male,36,Monthly,64.98,2,Yes
